@@ -1,7 +1,7 @@
 {
   "name": "Hob 社区",
   "version": 1,
-  "updatedAt": "2026-12-06T12:13:06.071Z",
+  "updatedAt": "2026-12-06T12:24:19.522Z",
   "packages": [
     {
       "id": "pack-3709d5a0",
@@ -19,9 +19,9 @@
       "sha256": "fc5adeee32a4d44d27185e6236311b0fa7e6d9fc6874314acf0876b5e1821847",
       "minHobVersion": "1.24.1",
       "license": "MIT",
-      "status": "published",
+      "status": "withdrawn",
       "publishedAt": "2026-12-06T12:13:02.369Z",
-      "updatedAt": "2026-12-06T12:13:02.369Z",
+      "updatedAt": "2026-12-06T12:24:19.157Z",
       "installs": null
     }
   ]
