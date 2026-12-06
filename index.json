@@ -1,6 +1,28 @@
 {
   "name": "Hob 社区",
   "version": 1,
-  "updatedAt": "2026-12-06T09:00:15.060Z",
-  "packages": []
+  "updatedAt": "2026-12-06T12:13:06.071Z",
+  "packages": [
+    {
+      "id": "pack-3709d5a0",
+      "kind": "assistant",
+      "name": "论文查询助手",
+      "summary": "",
+      "author": {
+        "name": "Hob 用户"
+      },
+      "version": "1.0.0",
+      "category": "其他",
+      "tags": [],
+      "downloadUrl": "https://github.com/ldt471146/hob-packages/releases/download/pack-3709d5a0-v1.0.0/pack-3709d5a0-1.0.0.hobpack",
+      "size": 41889,
+      "sha256": "fc5adeee32a4d44d27185e6236311b0fa7e6d9fc6874314acf0876b5e1821847",
+      "minHobVersion": "1.24.1",
+      "license": "MIT",
+      "status": "published",
+      "publishedAt": "2026-12-06T12:13:02.369Z",
+      "updatedAt": "2026-12-06T12:13:02.369Z",
+      "installs": null
+    }
+  ]
 }
