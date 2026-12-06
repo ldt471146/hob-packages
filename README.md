@@ -40,3 +40,5 @@
 ## 审核
 
 本仓库由仓库所有者审核。包内技能脚本默认停用，导入方需要逐条确认后手动启用。
+
+站点：https://ldt471146.github.io/hob-packages/ （GitHub Pages，main 分支根目录）
