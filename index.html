@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hob 社区 · 助手与群</title>
+<meta name="description" content="浏览 Hob 社区里的助手与群：看简介、技能和安装要求，下载 .hobpack 导入 Hob 就能用。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151516" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hob 社区">
+<meta property="og:title" content="Hob 社区 · 助手与群">
+<meta property="og:description" content="浏览 Hob 社区里的助手与群：看简介、技能和安装要求，下载 .hobpack 导入 Hob 就能用。">
+<meta property="og:url" content="https://ldt471146.github.io/hob-packages/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6a2b'/%3E%3Ctext x='32' y='44' font-family='system-ui,-apple-system,sans-serif' font-size='36' font-weight='700' fill='%23fff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <div class="brand-text">
+        <h1>Hob 社区</h1>
+        <p>助手与群，分享出来就能用。</p>
+      </div>
+    </div>
+    <nav class="head-links" aria-label="相关链接">
+      <a href="https://github.com/ldt471146/hob-packages/blob/main/README.md">投稿说明</a>
+      <a href="https://github.com/ldt471146/hob-packages">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <section id="controls" class="controls" hidden aria-label="搜索与筛选">
+    <div class="controls-row">
+      <label class="search">
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M10.5 3.5a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/><path d="M15.5 15.5 21 21"/></svg>
+        <input id="q" type="search" placeholder="搜索助手、群、作者" autocomplete="off" spellcheck="false" aria-label="搜索助手、群、作者">
+      </label>
+      <label class="sort">
+        <span class="visually-hidden">排序</span>
+        <select id="sort" aria-label="排序">
+          <option value="new">最新</option>
+          <option value="name">名称</option>
+        </select>
+      </label>
+    </div>
+    <div class="pills" id="kind-pills" role="group" aria-label="类型"></div>
+    <div class="pills" id="cat-pills" role="group" aria-label="分类" hidden></div>
+    <p class="count-line" id="count" role="status"></p>
+  </section>
+
+  <div id="view"></div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <section class="foot-block">
+      <h2>怎么投稿</h2>
+      <ol class="foot-steps">
+        <li>在 Hob 里选中一个助手或群，打开「分享到社区」。</li>
+        <li>预检通过后填名称、简介、分类、标签和许可证。</li>
+        <li>提交后包会上传到仓库的 Release，索引随之更新，这里就能看到。</li>
+      </ol>
+    </section>
+    <section class="foot-block">
+      <h2>链接</h2>
+      <ul class="foot-links">
+        <li><a href="https://github.com/ldt471146/hob-packages">GitHub 仓库</a></li>
+        <li><a href="https://github.com/ldt471146/hob-packages/blob/main/README.md">索引格式与投稿说明</a></li>
+        <li><a href="index.json">index.json</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="wrap foot-note">
+    <p>作者名由分享者填写，Hob 只校验来源；安装前请自行判断。导入后技能默认停用，确认内容后再启用。</p>
+    <p>© Hob 社区 · 由 GitHub Pages 托管</p>
+  </div>
+</footer>
+
+<noscript>
+  <div class="wrap noscript">这个页面要靠 JavaScript 读取社区索引。打开 JavaScript 后再刷新。</div>
+</noscript>
+</body>
+</html>
